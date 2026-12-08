@@ -124,7 +124,7 @@ export default function SearchBar({
       </form>
 
       {showList && (
-        <ul className="absolute z-50 mt-2 w-full rounded-2xl glass-strong shadow-xl overflow-hidden border border-white/10 max-h-72 overflow-y-auto">
+        <ul className="absolute z-50 mt-2 w-full rounded-2xl bg-slate-800/95 backdrop-blur-xl shadow-xl overflow-hidden border border-white/20 max-h-72 overflow-y-auto">
           {loading && suggestions.length === 0 && (
             <li className="px-4 py-3 text-sm text-white/50">Searching…</li>
           )}

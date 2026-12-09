@@ -264,7 +264,7 @@ export default function App() {
         </main>
 
         <footer className="relative z-10 py-6 text-center text-white/30 text-xs">
-          Weather via OpenWeatherMap · Places via Open-Meteo · Map tiles free (CARTO / OSM)
+          Weather via OpenWeatherMap · Places via Open-Meteo · &copy; Atmos
         </footer>
       </div>
     </div>
